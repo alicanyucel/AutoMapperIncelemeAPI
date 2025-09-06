@@ -1,0 +1,6 @@
+@AutoMapperIncelemeAPI_HostAddress = http://localhost:5105
+
+GET {{AutoMapperIncelemeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
