@@ -1,0 +1,11 @@
+bin/
+obj/
+.git/
+.vs/
+*.user
+*.suo
+*~
+
+# ignore Dockerfile artifacts
+**/bin/
+**/obj/
